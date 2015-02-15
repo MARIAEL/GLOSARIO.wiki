@@ -55,7 +55,7 @@ Algunas empresas que utilizan Python son Yahoo, Google, Walt Disney, la NASA, Re
 ![](http://grabilla.com/0520f-cfee7864-4943-47ca-a411-99591c10d1c1.png)
 
 
- #Oracle VM VirtualBox  
+#Oracle VM VirtualBox  
 
 Es un software de virtualización para arquitecturas x86/amd64.  
 Por medio de esta aplicación es posible instalar sistemas operativos adicionales, conocidos como «sistemas invitados», dentro de otro sistema operativo «anfitrión», cada uno con su propio ambiente virtual.  
