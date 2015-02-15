@@ -16,3 +16,16 @@ Fue desarrollado originalmente como un mero marco de gestión de contenidos (CMF
 ProcessWire se distribuye actualmente como CMF y CMS.
 
 ![](http://grabilla.com/0520f-312d006e-76c5-436a-87ab-8689d5c17519.png)
+
+
+#WORDPRESS  
+
+WordPress es un sistema de gestión de contenido o CMS (por sus siglas en inglés, Content Management System) enfocado a la creación de blogs (sitios web periódicamente actualizados).  
+Ha sido desarrollado en PHP para entornos que ejecuten MySQL y Apache.
+Es de código abierto y gratuito.    
+Se ha convertido junto a Movable Type en el CMS más popular de la blogosfera y en el más popular con respecto a cualquier otro CMS de uso general.  
+Las causas de su enorme crecimiento son, entre otras, su licencia, su facilidad de uso y sus características como gestor de contenidos.  
+
+Otro motivo a considerar sobre su éxito y extensión es la enorme comunidad de desarrolladores y diseñadores, encargados de desarrollarlo en general o crear complementos y temas para la comunidad. 
+
+![](http://grabilla.com/0520f-2e9dd701-623b-44be-be92-0640f3911f26.png)
